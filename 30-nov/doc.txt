@@ -1,0 +1,21 @@
+HTML-5 new tags
+1.<audio></audio>
+2.<video></video>
+3.<mark></mark>
+4.<ins></ins>
+5.<del></del>
+
+semantic tags
+1.<header></header>
+2.<nav></nav>
+3.<article></article>==>for paragraph
+4.<aside></aside>==>for blog/post
+5.<footer></footer>
+6.<button></button>
+
+Bootstrap:
+Bootstrap provide predefined classes which makes our webpages responsive.
+(it means a page can run on mobile ,tablet,desktop,laptop without scrooling.
+ its auto adjust according to screen size.)
+
+
