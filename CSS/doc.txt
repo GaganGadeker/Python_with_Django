@@ -1,0 +1,9 @@
+css box model
+it is a collection of boxes that wraps around every html elements.
+when we are talking about template it design with <div> tag.
+which includes following properties:
+border,padding,margin and inside padding we maintain content.
+margin
+border
+padding
+content

@@ -1,0 +1,112 @@
+#maindiv {
+    width: 900px;
+    margin: auto;
+}
+
+#header {
+    background-color: brown;
+    height: 180px;
+    position: relative;
+}
+
+#menu {
+    background-color: grey;
+    height: 40px;
+}
+
+#content1 {
+    background-color: aqua;
+    height: 400px;
+    width: 40%;
+    float: left;
+    position: relative;
+}
+
+#content2 {
+    background-color: beige;
+    height: 400px;
+    width: 60%;
+    float: right;
+}
+
+#footer {
+    background-color: grey;
+    height: 30px;
+}
+
+img {
+    height: 120px;
+    width: 140px;
+    margin-top: 30px;
+    margin-left: 40px;
+    border-radius: 70px;
+}
+
+span {
+    color: white;
+    font-size: 30px;
+    font-weight: bolder;
+    font-style: italic;
+    position: absolute;
+    margin-top: 80px;
+    margin-left: 30px;
+
+
+}
+
+p {
+    font-size: 15px;
+    font-weight: bold;
+    text-align: justify;
+    padding-left: 15px;
+    padding-right: 10px;
+}
+
+#MENU a {
+    color: white;
+    font-size: 20px;
+    margin-left: 30px;
+    /* margin-top: 30px; */
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+#content1 table {
+    position: absolute;
+    border: 1px solid blue;
+    margin-top: 10px;
+    margin-left: 30px;
+    border-radius: 8px
+}
+
+#content1 h2 {
+    margin-top: 70px;
+    margin-left: 90px;
+    color: green;
+}
+
+#content3 {
+    background-color: beige;
+    height: 400px;
+    width: 100%;
+    font-size: 20px;
+    color: black;
+    font-weight: bold;
+    margin-top: 10px;
+    float: inline-end;
+}
+
+#content3 table {
+    position: absolute;
+    border: 1px solid blue;
+    margin-top: 10px;
+    margin-left: 20%;
+    border-radius: 8px
+}
+
+#content3 h2 {
+    margin-top: 70px;
+    margin-left: 38%;
+    color: green;
+}
