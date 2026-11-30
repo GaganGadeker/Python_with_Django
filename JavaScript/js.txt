@@ -1,0 +1,33 @@
+it is a client side scripting language and it is used for validation animation and effects.
+
+Types of js:
+1.Internal js: within a webpage
+2.External js: within a project
+
+1.Internal:
+<script>
+   //write js code
+</script>
+
+2.External:
+using external file .js
+
+JavaScript Events:
+event is an action when action is occurs in a program it called a function.
+
+Type:
+1.onclick()
+
+Regular Expression:
+it is a sequence of character number and symbol.
+it is a search pattern, which check the given data is in correct format or not.
+regxlib.com
+
+test():- it is a predefined function iin js to check the regular expression on dhtml control.
+
+standard regular expression list:
+----------------------------------------
+1.only character /^[a-zA-Z]+$/
+2.indian mobile number /^[6-9]\d{9}$/
+3.for password /^[a-zA-Z0-9!@#$&_*]+$/
+4.strong password/^
